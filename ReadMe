@@ -1,0 +1,21 @@
+# School Library Management API
+
+## Features
+- Author management
+- Book borrowing & returns
+- JWT authentication
+- Pagination & search
+- Overdue books checker
+
+## Tech Stack
+- Node.js
+- Express.js
+- MongoDB
+- Mongoose
+- JWT
+
+## Installation
+npm install
+
+## Run Server
+npm run dev
